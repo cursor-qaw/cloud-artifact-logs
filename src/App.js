@@ -76,6 +76,13 @@ function App() {
             ))}
           </ul>
         )}
+
+        <button
+          type="button"
+          onClick={() => console.log("You're gonna need a bigger boat.")}
+        >
+          Bigger boat
+        </button>
       </main>
     </div>
   );
